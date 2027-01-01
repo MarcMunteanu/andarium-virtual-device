@@ -1,0 +1,38 @@
+# Generated diagnostic & boot reports
+reports/
+*.log
+logcat*.txt
+boot_report_*.txt
+pstore/
+last_kmsg*
+
+# Android / Kernel build artifacts
+out/
+build/
+dist/
+*.img
+*.bin
+*.elf
+*.ko
+*.o
+*.dtb
+*.dtbo
+*.tmp
+*.patch.rej
+*.orig
+
+# Local environment & secrets
+.env
+.env.*
+*.keystore
+*.jks
+local.properties
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
